@@ -6,7 +6,7 @@
 <div markdown="1">
    
 - Position : Full Stack
-- Stack: node js, express, mysql2, react, react-js-pagination, ckeditor, axios, html-react-parser, multer, fs, nodemailer, node-schedule
+- Stack: node js, express, mysql2, react, react-datepicker, ckeditor, html-react-parser, multer, axios,  fs, nodemailer, node-schedule, nodemon
 - Contributions
   - Front
     - 편지 작성 페이지 구현(ckeditor 사용)
