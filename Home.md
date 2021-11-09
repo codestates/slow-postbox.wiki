@@ -1,5 +1,6 @@
 # 프로젝트 소개:
 ## LOGO
+<img src="https://images.velog.io/images/bbaa3218/post/8d4dd02f-0736-4b6c-9552-8b1ee8dd1ee8/logo.png" width="300px;" height="300px;">
 
 ## About
 
