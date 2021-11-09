@@ -31,7 +31,7 @@
 <div markdown="1">       
 
 - Position : Full Stack
-- Stack: node js, express, mysql2, react, redux, react-js-pagination, axios
+- Stack: node js, express, mysql2, react, redux, axios
 - Contributions
   - Front
     - 받은 편지함(도착예정, 완료 구분) 페이지 구현(페이지네이션 포함)
@@ -75,7 +75,7 @@
 <div markdown="1">       
 
 - Position : Full Stack
-- Stack: node js, express, mysql2, react, redux, axios, react-js-pagination, aos
+- Stack: node js, express, mysql2, react, redux, axios, aos
 - Contributions
   - Front
     - 상단 고정 네비게이션 바 구현(로그인, 관리자 여부에 따른 표시)
