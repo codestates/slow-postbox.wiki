@@ -127,3 +127,5 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 - ClientSide
 
 ## node & npm 버전 통일
+node: v14.17.6
+npm: v6.14.15
