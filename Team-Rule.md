@@ -59,7 +59,7 @@ opnion0055: 구분 코드 해결: #123
 |:-|:-|:-|
 |main|main|프로덕션 스냅샷<br/>가장 최신의 배포된 버전|
 |dev|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
-|feature|feature/이슈번호-이름f<br/>eature/1-branch-name|dev에 병합|
+|feature|feature/이름<br/>feature/branch-name|dev에 병합|
 |hotfix	|hotfix/이슈번호<br/>hotfix/#911|메인에 병합|
 
 ![](https://user-images.githubusercontent.com/61301574/131607944-412f6d1e-b851-4d0a-9e2b-2eff09bc9e5e.jpeg)
