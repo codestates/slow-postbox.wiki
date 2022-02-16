@@ -53,7 +53,7 @@
 <div markdown="1">       
 
 - Position : Full Stack
-- Stack: node js, express, mysql2, react, axios, nodemailer, jsonwebtoken, cookie-parser
+- Stack: node.js, express, mysql2, react, redux, axios, nodemailer, jwt
 - Contributions
   - Front
     - 회원가입 페이지 구현(메일 인증 및 유효성 검사 포함)
